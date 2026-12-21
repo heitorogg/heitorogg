@@ -116,22 +116,7 @@ Atuo na interseção entre **produto, design e engenharia**: pesquiso e desenho 
 | **Decisão com evidência** | Métricas, testes de usabilidade e experimentos antes de opinião |
 | **Entrega contínua** | CI/CD, testes automatizados e deploy em edge |
 
----
 
-## 📂 Projetos em destaque
-
-> Troque cada `[preencher]` por dados reais. Prefira resultados mensuráveis a descrições genéricas.
-
-### 🔹 [Nome do projeto]
-**Papel:** [preencher] · **Stack:** [preencher]
-**Problema:** [preencher] · **Solução:** [preencher] · **Resultado:** [métrica real]
-[Ver case](https://heitorog.com.br) · [Código](https://github.com/)
-
-### 🔹 [Nome do projeto]
-**Papel:** [preencher] · **Stack:** [preencher]
-**Problema:** [preencher] · **Solução:** [preencher] · **Resultado:** [métrica real]
-
----
 
 ## 📊 GitHub
 
